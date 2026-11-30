@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080808">
+    <meta
+      name="description"
+      content="Push Pull Cult — Your Ritual. Strength, size, and conditioning programs built around your discipline, schedule, and equipment."
+    >
+    <title>Push Pull Cult — Your Ritual</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Push Pull Cult home">
+        <img class="wordmark-logo" src="assets/push-pull-cult-logo.png" alt="" width="32" height="48">
+        <span>PUSH PULL CULT<span class="wordmark-period">.</span></span>
+      </a>
+      <span class="header-motto">YOUR RITUAL</span>
+      <a class="header-link" href="#program-builder">
+        Find your ritual <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> PERSONALISED TRAINING PLANS</p>
+          <h1 id="page-title">YOUR<br><em>RITUAL</em></h1>
+          <p class="intro-description">
+            Strength. Size. Engine. Whatever you’re chasing, give it structure.
+            Programming built around your discipline, schedule, and equipment.
+          </p>
+          <a class="text-link" href="#program-builder">
+            Build your ritual <span aria-hidden="true">↗</span>
+          </a>
+          <div class="intro-note">
+            <span class="note-icon" aria-hidden="true">✳</span>
+            <span>PROGRAMS FOR ALL TRAINING LEVELS.</span>
+          </div>
+        </div>
+
+        <figure class="intro-art">
+          <img class="hero-logo" src="assets/push-pull-cult-logo.png"
+            alt="Push Pull Cult: a bone-coloured dagger wrapped in ribbons bearing the name"
+            width="768" height="1152" fetchpriority="high">
+          <figcaption class="art-caption">YOUR RITUAL</figcaption>
+        </figure>
+        <span class="intro-index" aria-hidden="true">YOUR RITUAL / PPC</span>
+      </section>
+
+      <ul class="discipline-strip" aria-label="Training disciplines">
+        <li>POWERLIFTING</li>
+        <li>BODYBUILDING</li>
+        <li>CROSSFIT</li>
+        <li>HYROX</li>
+        <li>GENERAL FITNESS</li>
+      </ul>
+
+      <section class="builder-section" id="program-builder" aria-labelledby="builder-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">YOUR RITUAL / 01</p>
+            <h2 id="builder-title">CHOOSE YOUR<br><em>DISCIPLINE.</em></h2>
+          </div>
+          <p class="section-aside">
+            Choose a training path, then set<br>your schedule and equipment.
+          </p>
+        </div>
+
+        <form id="plan-form">
+          <fieldset class="training-fieldset">
+            <legend><span class="step-number">01</span> What kind of training are you into?</legend>
+            <p class="field-hint">Pick the path that feels closest. You can always change it.</p>
+            <div class="training-options" role="group" aria-label="Choose a training path">
+              <button class="training-card" type="button" data-training="powerlifting" aria-pressed="false">
+                <span class="card-icon" aria-hidden="true">01 / STRENGTH</span>
+                <span class="card-title">Powerlifting</span>
+                <span class="card-caption">Get stronger at the big three</span>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="training-card" type="button" data-training="bodybuilding" aria-pressed="false">
+                <span class="card-icon" aria-hidden="true">02 / SIZE</span>
+                <span class="card-title">Bodybuilding</span>
+                <span class="card-caption">Build muscle with intention</span>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="training-card" type="button" data-training="crossfit" aria-pressed="false">
+                <span class="card-icon" aria-hidden="true">03 / CAPACITY</span>
+                <span class="card-title">CrossFit</span>
+                <span class="card-caption">Strength meets conditioning</span>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="training-card" type="button" data-training="hyrox" aria-pressed="false">
+                <span class="card-icon" aria-hidden="true">04 / ENDURANCE</span>
+                <span class="card-title">HYROX</span>
+                <span class="card-caption">Prepare for race day</span>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="training-card training-card-wide" type="button" data-training="general" aria-pressed="false">
+                <span class="card-icon" aria-hidden="true">05 / FOUNDATIONS</span>
+                <span class="card-title">New to training</span>
+                <span class="card-caption">Build a feel-good fitness routine</span>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </button>
+            </div>
+            <p class="field-error" id="training-error" aria-live="polite"></p>
+          </fieldset>
+
+          <fieldset class="details-fieldset">
+            <legend><span class="step-number">02</span> A few details about you</legend>
+            <div class="form-grid">
+              <label class="form-field" for="age">
+                <span class="field-label">Age</span>
+                <select id="age" name="age" required>
+                  <option value="" selected disabled>Select your age range</option>
+                  <option value="16-20">16–20 years</option>
+                  <option value="21-25">21–25 years</option>
+                  <option value="26-30">26–30 years</option>
+                  <option value="31-35">31–35 years</option>
+                  <option value="36-40">36–40 years</option>
+                  <option value="41-45">41–45 years</option>
+                  <option value="46-50">46–50 years</option>
+                  <option value="51-55">51–55 years</option>
+                  <option value="56-60">56–60 years</option>
+                  <option value="61-65">61–65 years</option>
+                  <option value="66-70">66–70 years</option>
+                  <option value="71-75">71–75 years</option>
+                  <option value="76-80">76–80 years</option>
+                  <option value="81-85">81–85 years</option>
+                  <option value="86-90">86–90 years</option>
+                  <option value="91-95">91–95 years</option>
+                  <option value="96-100">96–100 years</option>
+                </select>
+              </label>
+
+              <label class="form-field" for="weight">
+                <span class="field-label">Body weight (kg)</span>
+                <select id="weight" name="weight" required>
+                  <option value="" selected disabled>Select your weight</option>
+                </select>
+              </label>
+
+              <label class="form-field" for="days">
+                <span class="field-label">How many days can you train?</span>
+                <select id="days" name="days">
+                  <option value="2">2 days a week</option>
+                  <option value="3" selected>3 days a week</option>
+                  <option value="4">4 days a week</option>
+                  <option value="5">5 days a week</option>
+                  <option value="6">6 days a week</option>
+                </select>
+              </label>
+
+              <label class="form-field" for="weeks">
+                <span class="field-label">How many weeks of programming do you want?</span>
+                <select id="weeks" name="weeks">
+                  <option value="1" selected>1 week</option>
+                  <option value="2">2 weeks</option>
+                  <option value="3">3 weeks</option>
+                  <option value="4">4 weeks</option>
+                  <option value="5">5 weeks</option>
+                  <option value="6">6 weeks</option>
+                </select>
+              </label>
+            </div>
+
+            <fieldset class="equipment-fieldset">
+              <legend class="field-label">What equipment can you use?</legend>
+              <p class="field-hint">Choose all that apply.</p>
+              <div class="equipment-options">
+                <label class="check-option"><input type="checkbox" name="equipment" value="full-gym"><span>Full gym</span></label>
+                <label class="check-option"><input type="checkbox" name="equipment" value="barbell"><span>Barbell</span></label>
+                <label class="check-option"><input type="checkbox" name="equipment" value="dumbbells"><span>Dumbbells</span></label>
+                <label class="check-option"><input type="checkbox" name="equipment" value="cardio"><span>Cardio equipment</span></label>
+                <label class="check-option"><input type="checkbox" name="equipment" value="bodyweight"><span>Bodyweight only</span></label>
+              </div>
+            </fieldset>
+          </fieldset>
+
+          <div class="form-actions">
+            <p class="form-footnote">YOUR RITUAL</p>
+            <button class="submit-button" type="submit">
+              Build your ritual <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </form>
+
+        <section class="plan-result" id="plan-result" aria-live="polite" aria-labelledby="result-title" hidden>
+          <div class="result-topline">
+            <p class="eyebrow">YOUR RITUAL / THE PLAN</p>
+            <button class="reset-button" id="edit-plan" type="button">Edit answers <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="result-heading">
+            <div>
+              <h2 id="result-title">Your week</h2>
+              <p class="result-summary" id="result-summary"></p>
+            </div>
+            <span class="result-stamp" aria-hidden="true">YOUR<br>RITUAL</span>
+          </div>
+          <div id="program-weeks"></div>
+          <p class="result-note" id="result-note"></p>
+          <p class="safety-note" id="powerlifting-reference" hidden></p>
+          <p class="safety-note">
+            Use this as a starting point, not a medical prescription. Adjust movements
+            to your ability, prioritize good technique, and take rest when you need it.
+          </p>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#" aria-label="Push Pull Cult home">
+        <img class="wordmark-logo" src="assets/push-pull-cult-logo.png" alt="" width="32" height="48" loading="lazy">
+        <span>PUSH PULL CULT<span class="wordmark-period">.</span></span>
+      </a>
+      <span class="footer-year">YOUR RITUAL</span>
+    </footer>
+  </body>
+</html>
