@@ -213,26 +213,6 @@ h1 em {
   background: var(--accent);
 }
 
-.intro-note {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 32px;
-  color: var(--muted);
-  font-family: var(--mono);
-  font-size: 9px;
-  letter-spacing: 0.6px;
-}
-
-.note-icon {
-  display: grid;
-  width: 24px;
-  height: 24px;
-  place-items: center;
-  color: var(--accent);
-  font-size: 13px;
-}
-
 .intro-art {
   position: relative;
   width: min(350px, 100%);
@@ -888,10 +868,6 @@ select:focus-visible,
 
   .intro-description {
     max-width: 360px;
-  }
-
-  .intro-note {
-    margin-top: 28px;
   }
 
   .intro-art {
