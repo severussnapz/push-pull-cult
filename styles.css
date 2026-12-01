@@ -193,6 +193,13 @@ h1 em {
   line-height: 1.8;
 }
 
+.intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 28px;
+}
+
 .text-link {
   min-height: 51px;
   gap: 38px;
