@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080808">
+    <meta
+      name="description"
+      content="Push Pull Cult apparel. Training clothing for the ritual."
+    >
+    <title>Apparel — Push Pull Cult</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="apparel.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Push Pull Cult home">
+        <img class="wordmark-logo" src="assets/push-pull-cult-logo.png" alt="" width="32" height="48">
+        <span>PUSH PULL CULT<span class="wordmark-period">.</span></span>
+      </a>
+      <span class="header-motto">YOUR RITUAL</span>
+      <nav class="header-nav" aria-label="Site">
+        <a class="header-link" href="index.html">
+          Training <span aria-hidden="true">↗</span>
+        </a>
+        <a class="header-link" href="apparel.html" aria-current="page">
+          Apparel <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+
+    <main class="apparel-page">
+      <section class="apparel-intro" aria-labelledby="apparel-title">
+        <p class="eyebrow">YOUR RITUAL / SHOP</p>
+        <h1 id="apparel-title">APPAREL<span class="wordmark-period">.</span></h1>
+        <p class="apparel-description">
+          Clothing for the sessions. Pick your size, add it to your bag, and check out when payments go live.
+        </p>
+      </section>
+
+      <div class="store-layout">
+        <section class="product-grid" id="product-grid" aria-label="Products"></section>
+
+        <aside class="bag" aria-labelledby="bag-title">
+          <h2 id="bag-title">YOUR BAG</h2>
+          <p class="bag-empty" id="bag-empty">Your bag is empty.</p>
+          <ul class="bag-list" id="bag-items" aria-live="polite"></ul>
+          <p class="bag-total">
+            <span>Subtotal</span>
+            <span id="bag-subtotal">$0.00</span>
+          </p>
+          <button class="submit-button checkout-button" id="checkout" type="button" disabled>
+            Checkout coming soon
+          </button>
+          <p class="bag-note">Placeholder store. Products, prices and payments are not connected yet.</p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="index.html" aria-label="Push Pull Cult home">
+        <img class="wordmark-logo" src="assets/push-pull-cult-logo.png" alt="" width="32" height="48" loading="lazy">
+        <span>PUSH PULL CULT<span class="wordmark-period">.</span></span>
+      </a>
+      <span class="footer-year">YOUR RITUAL</span>
+    </footer>
+  </body>
+</html>
